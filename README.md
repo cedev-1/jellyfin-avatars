@@ -36,3 +36,7 @@ git clone https://github.com/cedev-1/jellyfin-avatars.git
 <img width="1508" height="498" alt="Screenshot 2026-06-10 at 11 17 37" src="https://github.com/user-attachments/assets/216d52ae-dd27-4dd1-b567-61bc98af9479" />
 
 <img width="1508" height="611" alt="Screenshot 2026-06-10 at 11 18 59" src="https://github.com/user-attachments/assets/8c71e1fa-665b-4f6b-82d2-9705f74d119c" />
+
+# Credits
+
+This project builds on the work of [BobHasNoSoul/jellyfin-avatars](https://github.com/BobHasNoSoul/jellyfin-avatars) and [kalibrado/jf-avatars](https://github.com/kalibrado/jf-avatars), which I used as a base and inspiration for the avatar images and the gallery.
